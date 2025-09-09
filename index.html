@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iglesia Apostólica de Jesús</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; background-color: #f9f9f9; color: #333; }
+        header { background-color: #003366; color: white; padding: 20px; text-align: center; }
+        nav { background-color: #0055a5; display: flex; justify-content: center; gap: 20px; padding: 10px; }
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+        section { padding: 40px; max-width: 900px; margin: auto; }
+        footer { background-color: #003366; color: white; text-align: center; padding: 15px; margin-top: 40px; }
+        .hero { text-align: center; background: url('https://upload.wikimedia.org/wikipedia/commons/6/6e/Church_placeholder.jpg') center/cover no-repeat; color: white; padding: 100px 20px; }
+        .hero h1 { font-size: 2.5em; margin-bottom: 10px; }
+        .button { background-color: #ffd700; color: black; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; }
+        form { display: flex; flex-direction: column; gap: 10px; }
+        form input, form textarea { padding: 10px; border: 1px solid #ccc; border-radius: 5px; width: 100%; }
+        form button { background-color: #0055a5; color: white; padding: 10px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+        form button:hover { background-color: #003366; }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Placeholder_logo.png" alt="Logo Iglesia" style="height:80px;">
+        <h1>Iglesia Apostólica de Jesús</h1>
+        <p>Centro poblado Incaraccay, Cangallo, Ayacucho</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#actividades">Actividades</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section class="hero" id="inicio">
+        <h1>Bienvenidos a la Iglesia Apostólica de Jesús</h1>
+        <p>"Un lugar para crecer en fe y comunidad"</p>
+        <a href="#nosotros" class="button">Conócenos</a>
+    </section>
+
+    <section id="nosotros">
+        <h2>Sobre Nosotros</h2>
+        <p>Somos una comunidad cristiana comprometida con la enseñanza de la Palabra de Dios y el servicio a nuestra comunidad.</p>
+        <p><strong>RUC:</strong> 20614332167</p>
+        <p><strong>Presidente:</strong> Abel Celestino Segovia Rodriguez</p>
+    </section>
+
+    <section id="actividades">
+        <h2>Actividades y Ministerios</h2>
+        <ul>
+            <li>Culto Dominical: 10:00 am</li>
+            <li>Estudio Bíblico: Miércoles 7:00 pm</li>
+            <li>Reunión de Jóvenes: Sábado 5:00 pm</li>
+        </ul>
+    </section>
+
+    <section id="eventos">
+        <h2>Próximos Eventos</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Church_event_placeholder.jpg" alt="Eventos Iglesia" style="width:100%;max-height:300px;object-fit:cover;border-radius:10px;">
+        <p>Pronto añadiremos nuestras actividades más recientes.</p>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Dirección: Centro poblado Incaraccay Mz L, Lt. 56, Cangallo, Ayacucho</p>
+        <p>Teléfono: +51 000 000 000</p>
+        <p>Email: contacto@iglesiaapostolica.org</p>
+        <form action="https://formspree.io/f/mnqkyozb" method="POST">
+            <input type="text" name="nombre" placeholder="Tu nombre" required>
+            <input type="email" name="email" placeholder="Tu correo electrónico" required>
+            <textarea name="mensaje" placeholder="Escribe tu mensaje" rows="5" required></textarea>
+            <button type="submit">Enviar mensaje</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Iglesia Apostólica de Jesús - Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
